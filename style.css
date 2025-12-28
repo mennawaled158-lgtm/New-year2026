@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: radial-gradient(circle, #000000, #1a1a1a);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+/* 💎 الكارت */
+.card {
+  background: linear-gradient(135deg, #111, #222);
+  color: white;
+  padding: 30px;
+  width: 340px;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 0 40px rgba(255,215,0,0.4);
+  z-index: 10;
+}
+
+h1 {
+  color: gold;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #ccc;
+}
+
+#counter {
+  margin: 15px 0;
+  color: #ffd700;
+  font-size: 15px;
+}
+
+#letter {
+  font-size: 17px;
+  min-height: 80px;
+  margin: 20px 0;
+}
+
+/* 🔘 الأزرار */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+button {
+  background: gold;
+  border: none;
+  border-radius: 50%;
+  padding: 10px 16px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ffcc00;
+}
+
+/* 🎇 ألعاب نارية */
+.fireworks span {
+  position: absolute;
+  font-size: 20px;
+  animation: explode 2s linear infinite;
+}
+
+@keyframes explode {
+  from {
+    transform: scale(0);
+    opacity: 1;
+  }
+  to {
+    transform: scale(3);
+    opacity: 0;
+  }
+}
+
+/* 📱 موبايل */
+@media (max-width: 600px) {
+  .card {
+    width: 90%;
+    padding: 20px;
+  }
+
+  #letter {
+    font-size: 16px;
+  }
+}
